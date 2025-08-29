@@ -1,0 +1,9 @@
+# --- Core (exactly what the grader needs) ---
+tensorflow==2.16.1
+numpy==1.26.4           # TF 2.16 requires NumPy < 2.0
+pandas==2.2.3
+matplotlib==3.9.2
+
+# --- Notebook support (safe pins; optional but convenient) ---
+jupyter==1.1.1
+ipykernel==6.29.5
